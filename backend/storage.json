@@ -1,0 +1,213 @@
+{
+  "records": [
+    {
+      "id": "record-01",
+      "date": "2026-03-28",
+      "total_sales": 28500,
+      "expenses": 19300,
+      "rent": 7000,
+      "stock": 8200,
+      "salary": 2800,
+      "utilities": 700,
+      "marketing": 400,
+      "other_expenses": 200,
+      "product_category_sales": {
+        "Men": 38,
+        "Women": 46,
+        "Kids": 19
+      },
+      "notes": "Weekend sale with strong women collection movement.",
+      "updated_at": "2026-03-28T18:00:00+00:00"
+    },
+    {
+      "id": "record-02",
+      "date": "2026-03-29",
+      "total_sales": 30100,
+      "expenses": 20540,
+      "rent": 7000,
+      "stock": 9300,
+      "salary": 2800,
+      "utilities": 720,
+      "marketing": 500,
+      "other_expenses": 220,
+      "product_category_sales": {
+        "Men": 42,
+        "Women": 51,
+        "Kids": 22
+      },
+      "notes": "Festive weekend footfall improved premium conversions.",
+      "updated_at": "2026-03-29T18:00:00+00:00"
+    },
+    {
+      "id": "record-03",
+      "date": "2026-04-01",
+      "total_sales": 19800,
+      "expenses": 15400,
+      "rent": 7000,
+      "stock": 4200,
+      "salary": 2800,
+      "utilities": 650,
+      "marketing": 550,
+      "other_expenses": 200,
+      "product_category_sales": {
+        "Men": 25,
+        "Women": 30,
+        "Kids": 15
+      },
+      "notes": "Month opening, average weekday traffic.",
+      "updated_at": "2026-04-01T18:00:00+00:00"
+    },
+    {
+      "id": "record-04",
+      "date": "2026-04-05",
+      "total_sales": 33800,
+      "expenses": 22150,
+      "rent": 7000,
+      "stock": 10400,
+      "salary": 2800,
+      "utilities": 700,
+      "marketing": 900,
+      "other_expenses": 350,
+      "product_category_sales": {
+        "Men": 47,
+        "Women": 59,
+        "Kids": 23
+      },
+      "notes": "Mall event campaign drove high weekend revenue.",
+      "updated_at": "2026-04-05T18:00:00+00:00"
+    },
+    {
+      "id": "record-05",
+      "date": "2026-04-10",
+      "total_sales": 21400,
+      "expenses": 17180,
+      "rent": 7000,
+      "stock": 5800,
+      "salary": 2800,
+      "utilities": 680,
+      "marketing": 650,
+      "other_expenses": 250,
+      "product_category_sales": {
+        "Men": 28,
+        "Women": 32,
+        "Kids": 13
+      },
+      "notes": "High stock replenishment impacted net margin.",
+      "updated_at": "2026-04-10T18:00:00+00:00"
+    },
+    {
+      "id": "record-06",
+      "date": "2026-04-15",
+      "total_sales": 35600,
+      "expenses": 22830,
+      "rent": 7000,
+      "stock": 10600,
+      "salary": 2800,
+      "utilities": 710,
+      "marketing": 1250,
+      "other_expenses": 470,
+      "product_category_sales": {
+        "Men": 45,
+        "Women": 64,
+        "Kids": 21
+      },
+      "notes": "Summer launch showed strong women premium assortment demand.",
+      "updated_at": "2026-04-15T18:00:00+00:00"
+    }
+  ],
+  "customers": [
+    {
+      "id": "customer-01",
+      "name": "Priya Nair",
+      "age": 31,
+      "gender": "Female",
+      "purchase_amount": 4280,
+      "visit_frequency": 9,
+      "product_category": "Women",
+      "preferred_channel": "WhatsApp",
+      "discount_sensitivity": 3,
+      "last_visit_date": "2026-04-14",
+      "joined_on": "2025-11-18",
+      "notes": "Responds well to festive previews."
+    },
+    {
+      "id": "customer-02",
+      "name": "Rahul Mehta",
+      "age": 28,
+      "gender": "Male",
+      "purchase_amount": 1680,
+      "visit_frequency": 5,
+      "product_category": "Men",
+      "preferred_channel": "SMS",
+      "discount_sensitivity": 5,
+      "last_visit_date": "2026-04-09",
+      "joined_on": "2025-12-22",
+      "notes": "Buys office and weekend wear."
+    },
+    {
+      "id": "customer-03",
+      "name": "Sana Ali",
+      "age": 24,
+      "gender": "Female",
+      "purchase_amount": 390,
+      "visit_frequency": 2,
+      "product_category": "Women",
+      "preferred_channel": "WhatsApp",
+      "discount_sensitivity": 9,
+      "last_visit_date": "2026-03-20",
+      "joined_on": "2026-02-27",
+      "notes": "Shops mostly during flash offers."
+    },
+    {
+      "id": "customer-04",
+      "name": "Karthik Raman",
+      "age": 36,
+      "gender": "Male",
+      "purchase_amount": 640,
+      "visit_frequency": 2,
+      "product_category": "Men",
+      "preferred_channel": "Social Media",
+      "discount_sensitivity": 6,
+      "last_visit_date": "2026-01-30",
+      "joined_on": "2025-08-12",
+      "notes": "Needs reactivation."
+    },
+    {
+      "id": "customer-05",
+      "name": "Anita Joseph",
+      "age": 29,
+      "gender": "Female",
+      "purchase_amount": 220,
+      "visit_frequency": 1,
+      "product_category": "Kids",
+      "preferred_channel": "SMS",
+      "discount_sensitivity": 4,
+      "last_visit_date": "2026-04-16",
+      "joined_on": "2026-04-16",
+      "notes": "First purchase for kids occasion wear."
+    },
+    {
+      "id": "108a6a05-98d2-400a-a536-8693e303878f",
+      "name": "Arun",
+      "age": 16,
+      "gender": "Male",
+      "purchase_amount": 2000.0,
+      "visit_frequency": 1,
+      "product_category": "Women",
+      "preferred_channel": "WhatsApp",
+      "discount_sensitivity": 5,
+      "last_visit_date": "2026-05-10",
+      "joined_on": "2026-05-10",
+      "notes": "",
+      "updated_at": "2026-05-10T08:44:27.442062+00:00",
+      "customer_type": "New Customers",
+      "buying_behavior_insight": "Recently acquired shoppers still forming preference and trust with the store.",
+      "suggested_marketing_strategy": "First-repeat purchase incentive within 15 days through SMS for Women category interest.",
+      "recommended_offer": "First-repeat purchase incentive within 15 days",
+      "marketing_channel": "SMS",
+      "retention_strategy": "Welcome onboarding with style suggestions and store updates",
+      "product_recommendation": "Best-selling starter items by age and gender profile",
+      "segment_score": 898.0
+    }
+  ]
+}

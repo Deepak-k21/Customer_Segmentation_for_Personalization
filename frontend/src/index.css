@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-primary-light: #4F46E5;
+  --color-primary-dark: #6366F1;
+  --color-secondary-light: #9333EA;
+  --color-secondary-dark: #A855F7;
+  --color-accent-light: #06B6D4;
+  --color-accent-dark: #22D3EE;
+
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+
+  --animate-gradient-x: gradient-x 15s ease infinite;
+  --animate-gradient-y: gradient-y 15s ease infinite;
+  --animate-gradient-xy: gradient-xy 15s ease infinite;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes gradient-x {
+
+    0%,
+    100% {
+      background-size: 200% 200%;
+      background-position: left center;
+    }
+
+    50% {
+      background-size: 200% 200%;
+      background-position: right center;
+    }
+  }
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+}
+
+:root {
+  --primary: #4F46E5;
+  --secondary: #9333EA;
+  --accent: #06B6D4;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+
+  body.dark {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/20 dark:border-slate-800/50 rounded-2xl shadow-xl transition-all duration-300;
+  }
+
+  .glass-panel {
+    @apply bg-white/80 dark:bg-slate-900/70 backdrop-blur-xl border border-slate-200 dark:border-slate-800/50 rounded-[2rem] shadow-xl transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full bg-white dark:bg-slate-900/50 border border-slate-300 dark:border-slate-800 rounded-xl px-4 py-3 outline-none focus:ring-2 ring-cyan-400/50 transition-all text-slate-900 dark:text-white;
+  }
+
+  .input-label {
+    @apply flex items-center gap-2 text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2;
+  }
+
+  .ripple-button {
+    @apply flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-white rounded-xl font-bold shadow-[0_0_20px_rgba(34,211,238,0.2)] hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary-light to-secondary-light dark:from-primary-dark dark:to-secondary-dark text-white rounded-xl font-semibold shadow-lg hover:shadow-primary-light/50 dark:hover:shadow-primary-dark/30 transform hover:-translate-y-1 transition-all duration-200 active:scale-95;
+  }
+
+  .nav-link {
+    @apply text-slate-600 dark:text-slate-400 hover:text-primary-light dark:hover:text-primary-dark font-medium transition-colors duration-200 relative;
+  }
+}
+
+/* Custom Gradient Background */
+.animated-bg {
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+.dark .animated-bg {
+  background: linear-gradient(-45deg, #0f172a, #1e1b4b, #312e81, #1e1b4b);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.mesh-gradient {
+  background-color: hsla(230, 100%, 10%, 1);
+  background-image:
+    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 100%, hsla(339, 49%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(253, 16%, 7%, 1) 0, transparent 50%);
+}
